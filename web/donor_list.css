@@ -1,0 +1,190 @@
+
+/* 
+    Created on : 30-Sept-2025, 10:52:59 am
+    Author     : HP
+*/
+
+:root {
+    --primary-red: #D2042D;
+    --dark-red: #8B0000;
+    --white: #ffffff;
+    --dark-blue: #121626;
+    --light-gray: #f8f8f8;
+    --medium-gray: #d4d4d4;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-blue);
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo svg {
+    fill: none;
+    stroke: var(--white);
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 2rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+.log-in-btn {
+    border: 1px solid var(--white);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.log-in-btn:hover {
+    background-color: var(--white);
+    color: var(--primary-red);
+}
+
+/* Donor List Page Specific Styles */
+.donor-list-page {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: var(--light-gray);
+}
+
+.results-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.results-header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--dark-blue);
+    margin-bottom: 0.5rem;
+}
+
+.results-header p {
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+.donors-grid-container {
+    display: flex;
+    justify-content: center;
+    padding: 0 5%;
+}
+
+.donors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.donor-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.blood-group {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-red);
+    background-color: #ffe6e6;
+    padding: 0.2rem 0.8rem;
+    border-radius: 5px;
+}
+
+.donor-avatar {
+    width: 60px;
+    height: 60px;
+    background-color: var(--primary-red);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.donor-avatar svg {
+    width: 32px;
+    height: 32px;
+    stroke: var(--white);
+}
+
+.card-body {
+    margin-bottom: 1.5rem;
+}
+
+.card-body h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--dark-blue);
+    margin-bottom: 0.5rem;
+}
+
+.card-body .location {
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+.card-footer {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: auto; /* Pushes the footer to the bottom of the card */
+}
+
+.contact-btn {
+    display: block;
+    width: 50%;
+    text-decoration: none;
+    text-align: center;
+    background-color: var(--dark-blue);
+    color: var(--white);
+    padding: 0.8rem;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.contact-btn:hover {
+    background-color: var(--primary-red);
+}

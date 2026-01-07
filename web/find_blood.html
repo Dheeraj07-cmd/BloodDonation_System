@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Find Blood</title>
+        <link rel="stylesheet" href="find_blood.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <header class="navbar">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2Z"
+                    stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path
+                    d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                    fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M12 6L12 18" stroke="#D2042D" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                <path d="M6 12L18 12" stroke="#D2042D" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                </svg>
+            </div>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="home.html#our-mission">About Us</a>
+                <a href="find_blood.html" class="active-link">Find Blood</a>
+                <a href="register.jsp">Register Now</a>
+                <a href="login.html" class="log-in-btn">Log In</a>
+            </nav>
+        </header>
+
+        <main class="find-blood-page">
+            <div class="find-blood-card">
+                <div class="left-panel"></div>
+                <div class="right-panel">
+                    <div class="recipient-details-container">
+                        <h2>Recipient Details</h2>
+                        <form action="FindBloodServlet33" method="post" >
+                            <div class="form-row">
+                                <label for="bloodgroup">Blood Group</label>
+                                <div class="input-container">
+                                    <select id="blood-group" name="bloodgroup" required >
+                                        <option value="" disabled selected></option>
+                                        <option value="A+">A+</option>
+                                        <option value="A-">A-</option>
+                                        <option value="B+">B+</option>
+                                        <option value="B-">B-</option>
+                                        <option value="AB+">AB+</option>
+                                        <option value="AB-">AB-</option>
+                                        <option value="O+">O+</option>
+                                        <option value="O-">O-</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label for="pincode">Pin Code</label>
+                                <div class="input-container">
+                                    <input id="pincode" type="number" name="pincode" required >
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label for="district">District</label>
+                                <div class="input-container">
+                                    <input id="district" type="text" name="district" required >
+                                </div>
+                            </div>
+                            <div class="submit-row">
+                                <button type="submit" class="proceed-btn" >
+                                    Proceed
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                          stroke-linejoin="round" />
+                                    <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2"
+                                          stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+
+</html>

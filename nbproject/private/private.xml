@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/home.html</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/index.css</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/register.jsp</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/register.css</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/login.html</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/login.css</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/src/java/controller/LoginServlet1.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/logout.jsp</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/find_blood.html</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/find_blood.css</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/donor_list.jsp</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/donor_profile.jsp</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/donor_list.css</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/src/java/db/DBConnector.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/src/java/controller/Delete_profileServlet4.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/src/java/dto/UserDTO.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/src/java/dao/UserDAO.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/src/java/controller/Update_DonorProfileServlet5.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/web/donor_profile.css</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/src/java/controller/RegisterServlet2.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Blood_Donation/src/java/controller/FindBloodServlet3.java</file>
+        </group>
+    </open-files>
+</project-private>

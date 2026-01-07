@@ -1,0 +1,282 @@
+/* 
+    Created on : 28-Sept-2025, 4:53:43 pm
+    Author     : HP
+*/
+/* General styles are assumed to be from previous examples, but here's a combined file for clarity. */
+:root {
+    --primary-red: #D2042D;
+    --dark-red: #8B0000;
+    --white: #ffffff;
+    --dark-blue: #121626;
+    --light-gray: #f8f8f8;
+    --medium-gray: #d4d4d4;
+    --border-gray: #E0E0E0;
+    --text-color: #616161;
+    --placeholder-color: #A0A0A0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-blue);
+    background-color: var(--light-gray);
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border-gray);
+}
+
+.logo svg {
+    width: 32px;
+    height: 32px;
+    fill: none;
+    stroke: var(--dark-blue);
+}
+.logo svg path:first-child {
+    stroke: var(--dark-blue);
+}
+.logo svg path:nth-child(2) {
+    fill: var(--white);
+    stroke: var(--white);
+}
+
+.nav-links a {
+    color: var(--dark-blue);
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 2rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.nav-links a:hover {
+    color: var(--primary-red);
+}
+
+.active-link {
+    border-bottom: 2px solid var(--primary-red);
+    font-weight: 600;
+}
+
+.log-in-btn {
+    border: 1px solid var(--dark-blue);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.log-in-btn:hover {
+    background-color: var(--dark-blue);
+    color: var(--white);
+}
+
+/* Find Blood Page Specific Styles */
+.find-blood-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+    background-color: var(--light-gray);
+}
+
+.find-blood-card {
+    display: flex;
+    max-width: 900px;
+    width: 100%;
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.left-panel {
+    flex: 1;
+    background: radial-gradient(circle at center, #D2042D 0%, #8B0000 100%);
+}
+
+.right-panel {
+    flex: 1;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.recipient-details-container {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.recipient-details-container h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--dark-blue);
+    margin-bottom: 2rem;
+}
+
+.recipient-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 20px 0px;
+}
+
+.form-row label {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.input-container {
+    position: relative;
+}
+
+.input-container select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%23333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-down"><polyline points="6 9 12 15 18 9"></polyline></svg>');
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1.2rem;
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border-gray);
+    border-radius: 5px;
+    font-size: 1rem;
+    color: var(--dark-blue);
+    cursor: pointer;
+    background-color: var(--white);
+}
+
+.input-container input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border-gray);
+    border-radius: 5px;
+    font-size: 1rem;
+    color: var(--dark-blue);
+    cursor: pointer;
+    background-color: var(--white);
+}
+.current-location-btn {
+    width: 100%;
+    background-color: var(--dark-blue);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.current-location-btn:hover {
+    background-color: #0d0f1a;
+}
+
+.or-separator {
+    text-align: center;
+    position: relative;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    margin: 1rem 0;
+}
+
+.or-separator::before,
+.or-separator::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background-color: var(--border-gray);
+}
+
+.or-separator::before {
+    left: 0;
+}
+
+.or-separator::after {
+    right: 0;
+}
+
+.submit-row {
+    margin-top: 1rem;
+    text-align: right;
+}
+
+.proceed-btn {
+    background: linear-gradient(45deg, #8B0000, #D2042D);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: transform 0.2s;
+}
+
+.proceed-btn:hover {
+    transform: translateY(-2px);
+}
+
+.proceed-btn svg {
+    width: 20px;
+    height: 20px;
+    stroke: var(--white);
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+    .find-blood-card {
+        flex-direction: column;
+    }
+
+    .left-panel {
+        height: 200px;
+    }
+    
+    .right-panel {
+        padding: 2rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .right-panel {
+        padding: 1.5rem;
+    }
+
+    .recipient-details-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .current-location-btn, .proceed-btn {
+        font-size: 0.9rem;
+    }
+}

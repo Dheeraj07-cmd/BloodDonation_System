@@ -1,0 +1,409 @@
+
+/* 
+    Created on : 28-Sept-2025, 11:04:46 am
+    Author     : HP
+*/
+
+:root {
+    --primary-red: #D2042D;
+    --dark-red: #8B0000;
+    --white: #ffffff;
+    --dark-blue: #121626;
+    --light-gray: #f8f8f8;
+    --medium-gray: #d4d4d4;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-blue);
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo svg {
+    fill: none;
+    stroke : var(--white);
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 2rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+.log-in-btn {
+    border: 1px solid var(--white);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.log-in-btn:hover {
+    background-color: var(--white);
+    color: var(--primary-red);
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10%;
+    background: linear-gradient(135deg, var(--dark-red), var(--primary-red));
+    color: var(--white);
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60%;
+    height: 100%;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M0,0 Q60,20 80,50 T100,100 L0,100 Z" fill="%23FFFFFF"/></svg>') no-repeat right center;
+    background-size: cover;
+    transform: scaleX(-1);
+    opacity: 0.1;
+}
+
+.hero-content {
+    max-width: 500px;
+    text-align: right;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    opacity: 0.8;
+}
+
+.cta-button {
+    background-color: var(--white);
+    color: var(--primary-red);
+    padding: 0.8rem 2.5rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+}
+
+/* Mission Section */
+.mission-section {
+    padding: 5rem 15%;
+    background-color: var(--light-gray);
+    text-align: center;
+}
+
+.mission-section h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--dark-blue);
+}
+
+.mission-section p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Collaborators Section */
+.collaborators-section {
+    padding: 5rem 10%;
+    text-align: center;
+}
+
+.collaborators-section h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 3rem;
+    color: var(--dark-blue);
+}
+
+.collaborator-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--medium-gray);
+    border-radius: 10px;
+    padding: 4rem 2rem;
+    flex: 1;
+    max-width: 300px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #666;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.dots {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: var(--medium-gray);
+    border-radius: 50%;
+}
+
+.dot.active {
+    background-color: var(--primary-red);
+}
+
+/* How to get Blood Section */
+.how-to-section {
+    padding: 5rem 10%;
+    text-align: center;
+}
+
+.how-to-section h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 5rem;
+    color: var(--dark-blue);
+}
+
+.how-to-steps {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.how-to-steps::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100px;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0,10 C20,0 40,20 60,10 C80,0 100,20" stroke="%23D2042D" stroke-width="2" fill="none"/></svg>') no-repeat center;
+    background-size: contain;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.step {
+    position: relative;
+    flex-basis: 30%;
+}
+
+.step .circle {
+    width: 120px;
+    height: 120px;
+    background-color: var(--white);
+    border: 2px solid var(--primary-red);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-red);
+    position: relative;
+    margin: 0 auto 1rem;
+    z-index: 1;
+}
+
+.step .edit-icon {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background-color: var(--primary-red);
+    border-radius: 50%;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.step .edit-icon svg {
+    width: 20px;
+    height: 20px;
+    stroke: var(--white);
+}
+
+.step p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 1rem;
+}
+
+.how-to-steps .step-1, .how-to-steps .step-3 {
+    padding-top: 150px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    padding: 4rem 10%;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+
+.newsletter h3, .get-started h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.newsletter form {
+    display: flex;
+    background-color: var(--white);
+    border-radius: 25px;
+    overflow: hidden;
+    width: 300px;
+}
+
+.newsletter input {
+    border: none;
+    padding: 0.7rem 1.5rem;
+    flex-grow: 1;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.newsletter button {
+    background-color: var(--white);
+    border: none;
+    padding: 0.7rem 1rem;
+    cursor: pointer;
+}
+
+.newsletter button svg {
+    width: 24px;
+    height: 24px;
+    fill: var(--dark-blue);
+}
+
+.get-started button {
+    background-color: var(--white);
+    color: var(--dark-blue);
+    border: none;
+    padding: 0.8rem 2.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.get-started button:hover {
+    opacity: 0.8;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-links {
+    display: flex;
+    gap: 4rem;
+}
+
+.link-column h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--medium-gray);
+}
+
+.link-column a {
+    display: block;
+    color: var(--white);
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.link-column a:hover {
+    color: var(--primary-red);
+}
+
+.footer-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.footer-meta p {
+    font-size: 0.8rem;
+    color: var(--medium-gray);
+    margin-bottom: 0.5rem;
+}
+
+.social-icons a {
+    margin-left: 1rem;
+    display: inline-block;
+}
+
+.social-icons a svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--white);
+    fill: none;
+}
